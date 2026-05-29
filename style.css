@@ -1,0 +1,156 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 520px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #4b3f72;
+  margin-bottom: 20px;
+}
+
+/* Input form */
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 8px rgba(118,75,162,0.3);
+}
+
+/* Add button */
+button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  background: #eee;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.filter-btn.active {
+  background: #764ba2;
+  color: white;
+}
+
+/* Todo list */
+ul {
+  padding: 0;
+}
+
+/* Task item */
+li {
+  list-style: none;
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  border-left: 5px solid #667eea;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Completed task */
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Buttons inside task */
+.actions button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Different button colors */
+.toggle-btn {
+  background: #4caf50;
+}
+
+.edit-btn {
+  background: #ffb703;
+}
+
+.delete-btn {
+  background: #e63946;
+}
+
+/* Edit input */
+.edit-input {
+  flex: 1;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
